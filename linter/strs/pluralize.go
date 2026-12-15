@@ -19,6 +19,7 @@ func NewPluralizeClient() *PluralizeClient {
 	c.AddPluralRule("(?i)sku$", "skus")
 	c.AddSingularRule("(?i)skus$", "sku")
 	c.AddUncountableRule("(?i)info$")
+	c.AddUncountableRule("(?i)values_ar$")
 	return c
 }
 
