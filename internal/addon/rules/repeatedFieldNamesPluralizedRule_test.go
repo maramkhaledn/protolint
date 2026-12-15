@@ -100,6 +100,22 @@ func TestRepeatedFieldNamesPluralizedRule_Apply(t *testing.T) {
 			},
 		},
 		{
+			name: "no failures for proto with the field name 'values_ar' by applying some customization internally",
+			inputProto: &parser.Proto{
+				ProtoBody: []parser.Visitee{
+					&parser.Service{},
+					&parser.Message{
+						MessageBody: []parser.Visitee{
+							&parser.Field{
+								IsRepeated: true,
+								FieldName:  "values_ar",
+							},
+						},
+					},
+				},
+			},
+		},
+		{
 			name: "no failures for proto with field names by applying some customization",
 			inputProto: &parser.Proto{
 				ProtoBody: []parser.Visitee{

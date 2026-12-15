@@ -27,6 +27,8 @@ func TestPluralizeClient_ToPlural(t *testing.T) {
 		{"special case #312: not change module_uris", "module_uris", "module_uris"},
 		{"case #447: PluralizeUncountableWord", "info", "info"},
 		{"case #447: PluralizeUncountableWord2", "additional_info", "additional_info"},
+		{"localized values: not change values_ar", "values_ar", "values_ar"},
+		{"localized values: not change attribute_values_ar", "attribute_values_ar", "attribute_values_ar"},
 	}
 	for _, test := range tests {
 		test := test
